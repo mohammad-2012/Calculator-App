@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator App | 22 js project</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+  <div class="calculator-container">
+    <div class="header-nav">
+      <span class="header-dot red-dot"></span>
+      <span class="header-dot yellow-dot"></span>
+      <span class="header-dot green-dot"></span>
+      <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="advanced-toggle" id="advancedToggle">
+        <i class="fas fa-chart-line"></i>
+      </button>
+    </div>
+
+    <div class="display-input-wrapper">
+      <div class="output-operand previous-operand"></div>
+      <div class="output-operand current-operand">0</div>
+    </div>
+
+    <div class="advanced-section" id="advancedSection">
+      <button class="adv-btn" data-func="sqrt">√</button>
+      <button class="adv-btn" data-func="square">x²</button>
+      <button class="adv-btn" data-func="cube">x³</button>
+      <button class="adv-btn" data-func="pow10">10ˣ</button>
+      <button class="adv-btn" data-func="fact">n!</button>
+      <button class="adv-btn" data-func="pi">π</button>
+      <button class="adv-btn" data-func="sin">sin</button>
+      <button class="adv-btn" data-func="cos">cos</button>
+      <button class="adv-btn" data-func="tan">tan</button>
+      <button class="adv-btn" data-func="ln">ln</button>
+      <button class="adv-btn" data-func="log">log</button>
+      <button class="adv-btn" data-func="reciprocal">1/x</button>
+    </div>
+
+    <div class="buttons-wrapper">
+      <button class="btn operator" data-btn="c">C</button>
+      <button class="btn operator green-operator" data-btn="/">
+        <i class="fa fa-divide"></i>
+      </button>
+      <button class="btn operator green-operator" data-btn="*">
+        <i class="fa fa-times"></i>
+      </button>
+      <button class="btn operator" data-btn="de">
+        <i class="fa fa-backspace"></i>
+      </button>
+      <button class="btn" data-btn="7">7</button>
+      <button class="btn" data-btn="8">8</button>
+      <button class="btn" data-btn="9">9</button>
+      <button class="btn operator green-operator" data-btn="-">
+        <i class="fa fa-minus"></i>
+      </button>
+      <button class="btn" data-btn="4">4</button>
+      <button class="btn" data-btn="5">5</button>
+      <button class="btn" data-btn="6">6</button>
+      <button class="btn operator green-operator" data-btn="+">
+        <i class="fa fa-plus"></i>
+      </button>
+      <button class="btn" data-btn="1">1</button>
+      <button class="btn" data-btn="2">2</button>
+      <button class="btn" data-btn="3">3</button>
+      <button class="btn operator green-operator" data-btn="=">
+        <i class="fa fa-equals"></i>
+      </button>
+      <button class="btn" data-btn=".">.</button>
+      <button class="btn" data-btn="0">0</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
